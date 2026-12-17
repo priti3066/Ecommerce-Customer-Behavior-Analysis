@@ -160,4 +160,4 @@ It transforms e-commerce data into business insights through SQL analysis, Pytho
 **Project Category:** Data Analytics  
 **Author:** Priti Pandey  
 **GitHub:** [priti3066](https://github.com/priti3066)
-<img width="1428" height="847" alt="Screenshot 2026-12-17 155328" src="https://github.com/user-attachments/assets/8fa0956f-b6b3-4411-b473-7b21481aa28e" />
+
